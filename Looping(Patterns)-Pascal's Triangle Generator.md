@@ -18,18 +18,38 @@ To write a Python program that generates **Pascal's Triangle** using numbers. Th
 4. For each row:
    - Print appropriate spaces to shape the triangle.
    - Compute values using the formula:  
-     \[
-     C(n, k) = \frac{n!}{k!(n-k)!}
-     \]
+     C(n, k) = n! / (k! * (n-k)!)
 5. Print all rows of Pascal’s Triangle.
 6. End the program.
 
 ---
 
 ## 🧪 Program
-Add Code Here
 
-## Sample Output
+    n = int(input("Enter the number of rows: "))
 
-## Result
+    for i in range(n):
+        for j in range(n - i - 1):
+            print(" ", end="")
 
+        num = 1
+        for j in range(i + 1):
+            print(num, end=" ")
+            num = num * (i - j) // (j + 1)
+
+        print()
+
+## 📤 Sample Output
+
+    Enter the number of rows: 5
+        1
+       1 1
+      1 2 1
+     1 3 3 1
+    1 4 6 4 1
+
+---
+
+## ✅ Result
+
+Thus, the Python program to generate Pascal's Triangle using looping statements was executed successfully.
